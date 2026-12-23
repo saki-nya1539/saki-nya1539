@@ -29,7 +29,9 @@ jobs:
           # 非公開リポジトリへの貢献も含めたい場合は、PROFILE_TOKEN という名前で
           # read:user 権限の Personal Access Token をシークレットに登録してください
           GITHUB_TOKEN: ${{ secrets.PROFILE_TOKEN || secrets.GITHUB_TOKEN }}
-        run: python3 .github/scripts/activity_radar.py "${{ github.repository_owner }}" dist/activity-cyber.svg
+        run: |
+          sudo chown -R "$USER" dist
+          python3 .github/scripts/activity_radar.py "${{ github.repository_owner }}" dist/activity-cyber.svg
 
       - name: Push to output branch
         uses: crazy-max/ghaction-github-pages@v4
