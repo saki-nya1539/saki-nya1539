@@ -114,10 +114,6 @@
 </div>
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=saki-nya1539&area=true&bg_color=0A0A12&color=C9D1D9&line=FF00E5&point=00F0FF&area_color=FF00E5&title_color=00F0FF&hide_border=true&radius=8" width="100%" />
-</div>
-
-<div align="center">
   <img src="https://raw.githubusercontent.com/saki-nya1539/saki-nya1539/output/github-snake-cyber.svg" width="100%" alt="contribution snake" />
 </div>
 
