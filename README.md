@@ -1,20 +1,20 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:98DDCA,50:D5ECC2,100:FFAAA7&height=230&section=header&text=Saki%20nya&fontSize=60&fontColor=ffffff&fontAlignY=38&animation=twinkling&desc=%E2%9C%BF%20Generative%20AI%20%C3%97%20IaC%20%E2%9C%BF%20Data%20%E2%9C%BF%20Dashboards%20%E2%9C%BF&descSize=18&descAlignY=60" width="100%" />
+<img src="./assets/header.svg" width="100%" alt="SAKI TSUNODA" />
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=M+PLUS+Rounded+1c&weight=700&size=22&pause=1200&color=FF8C69&center=true&vCenter=true&width=600&lines=%E3%81%AF%E3%81%98%E3%82%81%E3%81%BE%E3%81%97%E3%81%A6%E3%80%81Saki+nya+%E3%81%A7%E3%81%99+%F0%9F%8D%91;AI+%C3%97+Infrastructure+as+Code+%E2%98%81%EF%B8%8F;%E3%83%87%E3%83%BC%E3%82%BF%E5%88%86%E6%9E%90+%26+%E4%BA%88%E6%B8%AC+%F0%9F%93%88;15%E4%BB%A5%E4%B8%8A%E3%81%AE%E8%A8%80%E8%AA%9E%E3%81%A7%E3%82%82%E3%81%AE%E3%81%A5%E3%81%8F%E3%82%8A+%F0%9F%A7%A9" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=DotGothic16&weight=400&size=24&pause=1200&color=00F0FF&center=true&vCenter=true&width=600&lines=%E3%81%AF%E3%81%98%E3%82%81%E3%81%BE%E3%81%97%E3%81%A6%E3%80%81saki-nya1539+%E3%81%A7%E3%81%99+%E2%9A%A1;AI+%C3%97+Infrastructure+as+Code+%E2%98%81%EF%B8%8F;%E3%83%87%E3%83%BC%E3%82%BF%E5%88%86%E6%9E%90+%26+%E4%BA%88%E6%B8%AC+%F0%9F%93%88;15%E4%BB%A5%E4%B8%8A%E3%81%AE%E8%A8%80%E8%AA%9E%E3%81%A7%E3%82%82%E3%81%AE%E3%81%A5%E3%81%8F%E3%82%8A+%F0%9F%A7%A9" alt="Typing SVG" />
 
 <p>
-  <img src="https://img.shields.io/badge/Public_Repos-69-FFAAA7?style=for-the-badge&logo=github&logoColor=white" />
-  <img src="https://img.shields.io/badge/Focus-AI_%C3%97_IaC-7FCDB5?style=for-the-badge&logo=anthropic&logoColor=white" />
-  <img src="https://img.shields.io/badge/Based_in-Japan-F7C59F?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Public_Repos-69-00F0FF?style=for-the-badge&logo=github&logoColor=00F0FF&labelColor=0A0A12" />
+  <img src="https://img.shields.io/badge/Focus-AI_%C3%97_IaC-FF00E5?style=for-the-badge&logo=anthropic&logoColor=FF00E5&labelColor=0A0A12" />
+  <img src="https://img.shields.io/badge/Based_in-Japan-39FF14?style=for-the-badge&labelColor=0A0A12" />
 </p>
 
-<img src="https://komarev.com/ghpvc/?username=saki-nya1539&color=ff8c69&style=flat-square&label=%F0%9F%8D%91+Profile+Views" />
+<img src="https://komarev.com/ghpvc/?username=saki-nya1539&color=FAFF00&style=for-the-badge&labelColor=0A0A12&label=PROFILE+VIEWS" />
 
 </div>
 
----
+<img src="./assets/divider.svg" width="100%" />
 
 ## 🙋‍♀️ About Me
 
@@ -25,30 +25,34 @@
 - 📊 **Webダッシュボード** — Next.js + TypeScript で、売上分析・会計・不正検知などの可視化アプリを開発
 - 🧩 **外部ライブラリなしで作る** — 正規表現エンジン、N体シミュレーション、画像処理などを標準ライブラリだけで実装して、仕組みから学んでいます
 
+<img src="./assets/divider.svg" width="100%" />
+
 ## 🛠️ Tech Stack
 
 **Main**
 <p>
-  <img src="https://skillicons.dev/icons?i=python,ts,nextjs,react,tailwind,nodejs&perline=12" />
+  <img src="https://skillicons.dev/icons?i=python,ts,nextjs,react,tailwind,nodejs&theme=dark&perline=12" />
 </p>
 
 **Cloud / IaC / CI**
 <p>
-  <img src="https://skillicons.dev/icons?i=aws,azure,terraform,githubactions,git,sqlite&perline=12" />
+  <img src="https://skillicons.dev/icons?i=aws,azure,terraform,githubactions,git,sqlite&theme=dark&perline=12" />
 </p>
 
 **Also built with**
 <p>
-  <img src="https://skillicons.dev/icons?i=rust,go,cpp,c,cs,kotlin,swift,scala,dart,flutter,r,ruby,php,matlab,js&perline=15" />
+  <img src="https://skillicons.dev/icons?i=rust,go,cpp,c,cs,kotlin,swift,scala,dart,flutter,r,ruby,php,matlab,js&theme=dark&perline=15" />
 </p>
+
+<img src="./assets/divider.svg" width="100%" />
 
 ## 🌟 Featured Projects
 
 ### ☁️ AI × Infrastructure as Code
 
 <p align="center">
-  <a href="https://github.com/saki-nya1539/iac-genie"><img src="https://github-readme-stats.vercel.app/api/pin/?username=saki-nya1539&repo=iac-genie&theme=tokyonight&hide_border=true" /></a>
-  <a href="https://github.com/saki-nya1539/tf-review-bot"><img src="https://github-readme-stats.vercel.app/api/pin/?username=saki-nya1539&repo=tf-review-bot&theme=tokyonight&hide_border=true" /></a>
+  <a href="https://github.com/saki-nya1539/iac-genie"><img src="https://github-readme-stats.vercel.app/api/pin/?username=saki-nya1539&repo=iac-genie&bg_color=0A0A12&title_color=00F0FF&icon_color=FF00E5&text_color=C9D1D9&border_color=00F0FF&border_radius=8" /></a>
+  <a href="https://github.com/saki-nya1539/tf-review-bot"><img src="https://github-readme-stats.vercel.app/api/pin/?username=saki-nya1539&repo=tf-review-bot&bg_color=0A0A12&title_color=00F0FF&icon_color=FF00E5&text_color=C9D1D9&border_color=00F0FF&border_radius=8" /></a>
 </p>
 
 | Project | 概要 |
@@ -92,20 +96,30 @@
 
 </details>
 
+<img src="./assets/divider.svg" width="100%" />
+
 ## 📊 GitHub Stats
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=saki-nya1539&show_icons=true&hide_border=true&count_private=true&bg_color=FFFBF5&title_color=FF8C69&icon_color=3FBF9F&text_color=5A6B64&border_radius=12" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=saki-nya1539&layout=compact&hide_border=true&langs_count=10&bg_color=FFFBF5&title_color=FF8C69&text_color=5A6B64&border_radius=12" />
+  <img src="https://raw.githubusercontent.com/saki-nya1539/saki-nya1539/output/activity-cyber.svg" width="100%" alt="activity overview" />
 </div>
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=saki-nya1539&hide_border=true&border_radius=12&background=FFFBF5&ring=FF8C69&fire=3FBF9F&currStreakNum=FF8C69&sideNums=3FBF9F&currStreakLabel=FF8C69&sideLabels=5A6B64&dates=8FA39A&stroke=FFE0D0" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=saki-nya1539&show_icons=true&count_private=true&bg_color=0A0A12&title_color=00F0FF&icon_color=FF00E5&text_color=C9D1D9&border_color=00F0FF&border_radius=8&ring_color=FF00E5" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=saki-nya1539&layout=compact&langs_count=10&bg_color=0A0A12&title_color=00F0FF&icon_color=FF00E5&text_color=C9D1D9&border_color=00F0FF&border_radius=8" />
 </div>
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=saki-nya1539&hide_border=true&area=true&bg_color=FFFBF5&color=5A6B64&line=FF8C69&point=3FBF9F&area_color=FFD3B4&title_color=FF8C69&radius=12" width="100%" />
+  <img src="https://streak-stats.demolab.com?user=saki-nya1539&border_radius=8&background=0A0A12&border=00F0FF&ring=FF00E5&fire=39FF14&currStreakNum=00F0FF&sideNums=FF00E5&currStreakLabel=00F0FF&sideLabels=C9D1D9&dates=8B949E&stroke=1F1F2E" />
+</div>
+
+<div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=saki-nya1539&area=true&bg_color=0A0A12&color=C9D1D9&line=FF00E5&point=00F0FF&area_color=FF00E5&title_color=00F0FF&hide_border=true&radius=8" width="100%" />
+</div>
+
+<div align="center">
+  <img src="https://raw.githubusercontent.com/saki-nya1539/saki-nya1539/output/github-snake-cyber.svg" width="100%" alt="contribution snake" />
 </div>
 
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FFAAA7,50:D5ECC2,100:98DDCA&height=120&section=footer" width="100%" />
+<img src="./assets/footer.svg" width="100%" />

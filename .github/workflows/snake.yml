@@ -1,0 +1,40 @@
+name: Generate contribution snake
+
+on:
+  schedule:
+    - cron: "0 15 * * *"   # 毎日 0:00 (JST)
+  workflow_dispatch:
+  push:
+    branches: [main]
+
+permissions:
+  contents: write
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Generate snake SVG
+        uses: Platane/snk@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/github-snake-cyber.svg?palette=github-dark&color_snake=#FF00E5&color_dots=#161622,#003b40,#007a80,#00c2cc,#00F0FF
+
+      - name: Generate activity radar SVG
+        env:
+          # 非公開リポジトリへの貢献も含めたい場合は、PROFILE_TOKEN という名前で
+          # read:user 権限の Personal Access Token をシークレットに登録してください
+          GITHUB_TOKEN: ${{ secrets.PROFILE_TOKEN || secrets.GITHUB_TOKEN }}
+        run: python3 .github/scripts/activity_radar.py "${{ github.repository_owner }}" dist/activity-cyber.svg
+
+      - name: Push to output branch
+        uses: crazy-max/ghaction-github-pages@v4
+        with:
+          target_branch: output
+          build_dir: dist
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
